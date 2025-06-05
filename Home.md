@@ -1,1 +1,1 @@
-Welcome to the alexzeecomedy.github.io wiki!
+Welcome to the alexzeecomedy.com wiki!
